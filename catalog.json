@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updated": "2027-01-01",
   "patches": [
     {
@@ -57,6 +57,179 @@
       "preview": "previews/goku.png",
       "file": "patches/Goku.3105",
       "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Goku.3105",
+      "requiresPassword": false
+    },
+    {
+      "id": "aim-pecho",
+      "name": "Aim Pecho",
+      "version": "1.0",
+      "kind": "patch",
+      "category": "no-antenna",
+      "description": "Aim pecho (GlizzyNet).",
+      "file": "patches/Aim Pecho.3105",
+      "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Aim%20Pecho.3105",
+      "requiresPassword": false
+    },
+    {
+      "id": "aim-cuello",
+      "name": "Aim Cuello",
+      "version": "1.0",
+      "kind": "patch",
+      "category": "no-antenna",
+      "description": "Aim cuello (GlizzyNet).",
+      "file": "patches/Aim Cuello.3105",
+      "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Aim%20Cuello.3105",
+      "requiresPassword": false
+    },
+    {
+      "id": "aim-drag",
+      "name": "Aim Drag",
+      "version": "1.0",
+      "kind": "patch",
+      "category": "no-antenna",
+      "description": "Aim drag (GlizzyNet).",
+      "file": "patches/Aim Drag.3105",
+      "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Aim%20Drag.3105",
+      "requiresPassword": false
+    },
+    {
+      "id": "holo",
+      "name": "Holo",
+      "version": "1.0",
+      "kind": "patch",
+      "category": "textures",
+      "description": "Holograma (GlizzyNet).",
+      "file": "patches/Holo.3105",
+      "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Holo.3105",
+      "requiresPassword": false
+    },
+    {
+      "id": "aimbot-body-obb56",
+      "name": "Aimbot Body - OBB56",
+      "version": "1.0",
+      "kind": "patch",
+      "category": "no-antenna",
+      "description": "Aimbot body OBB56 (GlizzyNet).",
+      "file": "patches/Aimbot Body - OBB56.3105",
+      "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Aimbot%20Body%20-%20OBB56.3105",
+      "requiresPassword": false
+    },
+    {
+      "id": "aimbot-drag-obb56",
+      "name": "Aimbot Drag - OBB56",
+      "version": "1.0",
+      "kind": "patch",
+      "category": "no-antenna",
+      "description": "Aimbot drag OBB56 (GlizzyNet).",
+      "file": "patches/Aimbot Drag - OBB56.3105",
+      "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Aimbot%20Drag%20-%20OBB56.3105",
+      "requiresPassword": false
+    },
+    {
+      "id": "aimbot-neck-obb56",
+      "name": "Aimbot Neck - OBB56",
+      "version": "1.0",
+      "kind": "patch",
+      "category": "no-antenna",
+      "description": "Aimbot cuello OBB56 (GlizzyNet).",
+      "file": "patches/Aimbot Neck - OBB56.3105",
+      "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Aimbot%20Neck%20-%20OBB56.3105",
+      "requiresPassword": false
+    },
+    {
+      "id": "textura-among-us",
+      "name": "Textura Among Us",
+      "version": "1.0",
+      "kind": "patch",
+      "category": "textures",
+      "description": "Textura Among Us para Alok Renacido.",
+      "preview": "previews/textura-among-us.png",
+      "file": "patches/Textura Among Us.3105",
+      "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Textura%20Among%20Us.3105",
+      "requiresPassword": false
+    },
+    {
+      "id": "textura-bugs-bunny",
+      "name": "Textura Bugs Bunny",
+      "version": "1.0",
+      "kind": "patch",
+      "category": "textures",
+      "description": "Textura Bugs Bunny para Dimitri.",
+      "preview": "previews/textura-bugs-bunny.png",
+      "file": "patches/Textura Bugs Bunny.3105",
+      "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Textura%20Bugs%20Bunny.3105",
+      "requiresPassword": false
+    },
+    {
+      "id": "textura-hip-r",
+      "name": "Textura Hip R",
+      "version": "1.0",
+      "kind": "patch",
+      "category": "textures",
+      "description": "Textura Hip R para Dimitri.",
+      "preview": "previews/textura-hip-r.png",
+      "file": "patches/Textura Hip R.3105",
+      "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Textura%20Hip%20R.3105",
+      "requiresPassword": false
+    },
+    {
+      "id": "textura-woody",
+      "name": "Textura Woody",
+      "version": "1.0",
+      "kind": "patch",
+      "category": "textures",
+      "description": "Textura Woody para Dimitri.",
+      "preview": "previews/textura-woody.png",
+      "file": "patches/Textura Woody.3105",
+      "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Textura%20Woody.3105",
+      "requiresPassword": false
+    },
+    {
+      "id": "textura-gta-san",
+      "name": "Textura GTA San",
+      "version": "1.0",
+      "kind": "patch",
+      "category": "textures",
+      "description": "Textura GTA San para Dimitri.",
+      "preview": "previews/textura-gta-san.png",
+      "file": "patches/Textura GTA San.3105",
+      "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Textura%20GTA%20San.3105",
+      "requiresPassword": false
+    },
+    {
+      "id": "textura-pantera-rosa",
+      "name": "Textura Pantera Rosa",
+      "version": "1.0",
+      "kind": "patch",
+      "category": "textures",
+      "description": "Textura Pantera Rosa para Dimitri.",
+      "preview": "previews/textura-pantera-rosa.png",
+      "file": "patches/Textura Pantera Rosa.3105",
+      "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Textura%20Pantera%20Rosa.3105",
+      "requiresPassword": false
+    },
+    {
+      "id": "textura-steam-heroico",
+      "name": "Textura Steam + Heroico S8",
+      "version": "1.0",
+      "kind": "patch",
+      "category": "textures",
+      "description": "Textura Steam + Heroico S8 para Dimitri.",
+      "preview": "previews/textura-steam-heroico.png",
+      "file": "patches/Textura Steam + Heroico S8.3105",
+      "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Textura%20Steam%20%2B%20Heroico%20S8.3105",
+      "requiresPassword": false
+    },
+    {
+      "id": "textura-hip-2",
+      "name": "Textura Hip 2",
+      "version": "1.0",
+      "kind": "patch",
+      "category": "textures",
+      "description": "Textura Hip 2 para Alok Renacido.",
+      "preview": "previews/textura-hip-2.png",
+      "file": "patches/Textura Hip 2.3105",
+      "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Textura%20Hip%202.3105",
       "requiresPassword": false
     }
   ],
