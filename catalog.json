@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "updated": "2027-01-01",
+  "patches": [
+    {"id":"hs-pecho","name":"Hs Pecho","version":"1.0","kind":"patch","file":"patches/Hs Pecho.3105","url":"https://raw.githubusercontent.com/K0vzx/Kapponi-patches/main/patches/Hs%20Pecho.3105","requiresPassword":false},
+    {"id":"hs-drag-30","name":"Hs Drag 30%","version":"1.0","kind":"patch","file":"patches/Hs Drag 30%.3105","url":"https://raw.githubusercontent.com/K0vzx/Kapponi-patches/main/patches/Hs%20Drag%2030%25.3105","requiresPassword":false}
+  ],
+  "skins": []
+}
