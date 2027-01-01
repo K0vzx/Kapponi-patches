@@ -1,5 +1,11 @@
 {
   "version": 1,
   "updated": "2027-01-01",
-  "licenses": []
+  "licenses": [
+    {
+      "key": "KPPNI$-037391$)166KDHA",
+      "udid": "00008020-001338213AF1002E",
+      "active": true
+    }
+  ]
 }
