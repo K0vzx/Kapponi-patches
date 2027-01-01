@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2027-01-01",
   "patches": [
     {
@@ -7,6 +7,8 @@
       "name": "Hs Pecho",
       "version": "1.0",
       "kind": "patch",
+      "category": "no-antenna",
+      "description": "Headshot chest adjustment, no antenna.",
       "file": "patches/Hs Pecho.3105",
       "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Hs%20Pecho.3105",
       "requiresPassword": false
@@ -16,8 +18,45 @@
       "name": "Hs Drag 30%",
       "version": "1.0",
       "kind": "patch",
+      "category": "no-antenna",
+      "description": "30% drag adjustment, no antenna.",
       "file": "patches/Hs Drag 30%.3105",
       "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Hs%20Drag%2030%25.3105",
+      "requiresPassword": false
+    },
+    {
+      "id": "aim-body-anten",
+      "name": "Aim Body + Antena",
+      "version": "1.0",
+      "kind": "patch",
+      "category": "with-antenna",
+      "description": "Aim body with antenna.",
+      "file": "patches/AIM BODY ANTEN.3105",
+      "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/AIM%20BODY%20ANTEN.3105",
+      "requiresPassword": false
+    },
+    {
+      "id": "maduro-preso",
+      "name": "Maduro Preso",
+      "version": "1.0",
+      "kind": "patch",
+      "category": "textures",
+      "description": "Texture pack — replaces character appearance.",
+      "preview": "previews/maduro-preso.jpg",
+      "file": "patches/Maduro Preso.3105",
+      "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Maduro%20Preso.3105",
+      "requiresPassword": false
+    },
+    {
+      "id": "goku",
+      "name": "Goku",
+      "version": "1.0",
+      "kind": "patch",
+      "category": "textures",
+      "description": "Texture pack — Goku character texture.",
+      "preview": "previews/goku.jpg",
+      "file": "patches/Goku.3105",
+      "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Goku.3105",
       "requiresPassword": false
     }
   ],
