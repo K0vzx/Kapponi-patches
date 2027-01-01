@@ -42,7 +42,7 @@
       "kind": "patch",
       "category": "textures",
       "description": "Texture pack — replaces character appearance.",
-      "preview": "previews/maduro-preso.jpg",
+      "preview": "previews/maduro-preso.png",
       "file": "patches/Maduro Preso.3105",
       "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Maduro%20Preso.3105",
       "requiresPassword": false
@@ -54,7 +54,7 @@
       "kind": "patch",
       "category": "textures",
       "description": "Texture pack — Goku character texture.",
-      "preview": "previews/goku.jpg",
+      "preview": "previews/goku.png",
       "file": "patches/Goku.3105",
       "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Goku.3105",
       "requiresPassword": false
