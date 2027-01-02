@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "updated": "2027-01-02",
   "patches": [
     {
@@ -242,6 +242,18 @@
       "preview": "previews/arm-rgb-scar.png",
       "file": "patches/Arm RGB SCAR.3105",
       "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Arm%20RGB%20SCAR.3105",
+      "requiresPassword": false
+    },
+    {
+      "id": "arm-rgb-scar-2",
+      "name": "Arm RGB SCAR 2",
+      "version": "1.0",
+      "kind": "patch",
+      "category": "textures",
+      "description": "Arm RGB 2 — SCAR Megalodón Alfa.",
+      "preview": "previews/arm-rgb-scar-2.png",
+      "file": "patches/Arm RGB SCAR 2.3105",
+      "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Arm%20RGB%20SCAR%202.3105",
       "requiresPassword": false
     }
   ],
