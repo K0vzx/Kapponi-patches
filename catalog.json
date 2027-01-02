@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "updated": "2027-01-01",
+  "version": 4,
+  "updated": "2027-01-02",
   "patches": [
     {
       "id": "hs-pecho",
@@ -65,7 +65,7 @@
       "version": "1.0",
       "kind": "patch",
       "category": "no-antenna",
-      "description": "Aim pecho (GlizzyNet).",
+      "description": "Aim pecho .",
       "file": "patches/Aim Pecho.3105",
       "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Aim%20Pecho.3105",
       "requiresPassword": false
@@ -76,7 +76,7 @@
       "version": "1.0",
       "kind": "patch",
       "category": "no-antenna",
-      "description": "Aim cuello (GlizzyNet).",
+      "description": "Aim cuello .",
       "file": "patches/Aim Cuello.3105",
       "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Aim%20Cuello.3105",
       "requiresPassword": false
@@ -87,7 +87,7 @@
       "version": "1.0",
       "kind": "patch",
       "category": "no-antenna",
-      "description": "Aim drag (GlizzyNet).",
+      "description": "Aim drag .",
       "file": "patches/Aim Drag.3105",
       "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Aim%20Drag.3105",
       "requiresPassword": false
@@ -98,7 +98,7 @@
       "version": "1.0",
       "kind": "patch",
       "category": "textures",
-      "description": "Holograma (GlizzyNet).",
+      "description": "Holograma .",
       "file": "patches/Holo.3105",
       "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Holo.3105",
       "requiresPassword": false
@@ -109,7 +109,7 @@
       "version": "1.0",
       "kind": "patch",
       "category": "no-antenna",
-      "description": "Aimbot body OBB56 (GlizzyNet).",
+      "description": "Aimbot body OBB56 .",
       "file": "patches/Aimbot Body - OBB56.3105",
       "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Aimbot%20Body%20-%20OBB56.3105",
       "requiresPassword": false
@@ -120,7 +120,7 @@
       "version": "1.0",
       "kind": "patch",
       "category": "no-antenna",
-      "description": "Aimbot drag OBB56 (GlizzyNet).",
+      "description": "Aimbot drag OBB56 .",
       "file": "patches/Aimbot Drag - OBB56.3105",
       "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Aimbot%20Drag%20-%20OBB56.3105",
       "requiresPassword": false
@@ -131,7 +131,7 @@
       "version": "1.0",
       "kind": "patch",
       "category": "no-antenna",
-      "description": "Aimbot cuello OBB56 (GlizzyNet).",
+      "description": "Aimbot cuello OBB56 .",
       "file": "patches/Aimbot Neck - OBB56.3105",
       "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Aimbot%20Neck%20-%20OBB56.3105",
       "requiresPassword": false
@@ -230,6 +230,18 @@
       "preview": "previews/textura-hip-2.png",
       "file": "patches/Textura Hip 2.3105",
       "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Textura%20Hip%202.3105",
+      "requiresPassword": false
+    },
+    {
+      "id": "arm-rgb-scar",
+      "name": "Arm RGB SCAR",
+      "version": "1.0",
+      "kind": "patch",
+      "category": "textures",
+      "description": "Arm RGB — SCAR Megalodón Alfa.",
+      "preview": "previews/arm-rgb-scar.png",
+      "file": "patches/Arm RGB SCAR.3105",
+      "url": "https://raw.githubusercontent.com/K0vzx/Kapponi-patches/refs/heads/main/patches/Arm%20RGB%20SCAR.3105",
       "requiresPassword": false
     }
   ],
